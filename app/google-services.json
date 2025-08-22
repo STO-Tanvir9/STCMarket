@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "508081567341",
+    "project_id": "stcmarket-eedd2",
+    "storage_bucket": "stcmarket-eedd2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508081567341:android:d51c7afce04577fba3f164",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1l3MTNa4Ce0UlomjU6Fo4wgLFDgMm6AE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
